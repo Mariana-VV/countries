@@ -1,0 +1,14 @@
+@use "../main/index" as *;
+
+.container {
+  margin: 0 auto;
+  max-width: 1280px;
+
+  @include onTablet {
+    max-width: 688px;
+  }
+
+  @include onMobile {
+    max-width: 343px;
+  }
+}

@@ -1,0 +1,11 @@
+@mixin text-preset2 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 137.5%;
+}
+
+@mixin text-preset3 {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 145%;
+}

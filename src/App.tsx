@@ -1,7 +1,13 @@
-import "./App.css";
+import "./App.scss";
+import { Header } from "./modules/Header/Header";
+import { Outlet } from "react-router-dom";
 
-function App() {
-  return <>hallo</>;
+export default function App() {
+  return (
+    <>
+      <Header />
+
+      <Outlet />
+    </>
+  );
 }
-
-export default App;

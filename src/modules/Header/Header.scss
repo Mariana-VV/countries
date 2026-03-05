@@ -1,0 +1,14 @@
+@use "../../styles/globals.scss" as *;
+
+.header {
+  padding: 23.5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.0562);
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  & h1 {
+    @include text-preset2;
+  }
+}

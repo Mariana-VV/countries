@@ -1,0 +1,11 @@
+@use "../../styles/globals.scss" as *;
+
+.switcher {
+  &__light,
+  &__dark {
+    display: flex;
+    gap: 8px;
+    background: light-dark($white, $blue900);
+    color: light-dark($grey400, $white);
+  }
+}
