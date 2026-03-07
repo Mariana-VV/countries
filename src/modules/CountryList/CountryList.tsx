@@ -9,7 +9,7 @@ export const CountryList: React.FC<Props> = ({ countries }) => {
   return (
     countries &&
     countries.map((country) => (
-      <CountryItem country={country} key={country.name} />
+      <CountryItem country={country} key={country.name.common} />
     ))
   );
 };

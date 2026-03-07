@@ -1,4 +1,3 @@
-import { useState } from "react";
 import "./SearchInput.scss";
 
 type Props = {

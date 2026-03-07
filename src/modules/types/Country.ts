@@ -1,10 +1,12 @@
 export interface Country {
-  image: {
-    src: string;
+  capital: string;
+  flags: {
+    svg: string;
     alt: string;
   };
-  name: string;
+  name: {
+    common: string;
+  };
   population: string;
   region: string;
-  capital: string;
 }

@@ -1,6 +1,6 @@
 import type { Country } from "../types/Country";
 import "./CountryItem.scss";
-import { Link, Outlet } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 type Props = {
   country: Country;
@@ -9,12 +9,16 @@ type Props = {
 export const CountryItem: React.FC<Props> = ({ country }) => {
   return (
     <>
-      <Link to={`${country.name}`} className="card" key={country.name}>
+      <Link
+        to={`${country.name.common}`}
+        className="card"
+        key={country.name.common}
+      >
         <div className="card__image">
-          <img src={country.image.src} alt={country.image.alt} />
+          <img src={country.flags.svg} alt={country.flags.alt} />
         </div>
         <div className="card__content">
-          <h2 className="card__title">{country.name}</h2>
+          <h2 className="card__title">{country.name.common}</h2>
           <ul className="card__list">
             <li className="card__item">
               Population:
