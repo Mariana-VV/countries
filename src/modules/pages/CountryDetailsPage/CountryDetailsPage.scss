@@ -1,0 +1,15 @@
+@use "../../../styles/main/variables" as *;
+@use "../../../styles/main/mixins" as *;
+@use "../../../styles/blocks/container.scss" as *;
+
+.details {
+  padding-block: 80px;
+
+  &__btn {
+    padding: 4px 32px;
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.1);
+    @include flex;
+    gap: 8px;
+    color: $grey950;
+  }
+}

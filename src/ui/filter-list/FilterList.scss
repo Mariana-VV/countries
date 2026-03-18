@@ -1,0 +1,27 @@
+@use "../../styles/globals.scss" as *;
+
+.filter {
+  position: relative;
+  box-shadow: 0 2px 9px rgba(0, 0, 0, 0.0532);
+  padding: 18px 24px;
+  &__label {
+    @include text-preset5Reg;
+    color: $grey950;
+  }
+
+  &__list {
+    background: $white;
+    width: 100%;
+    padding: 16px 24px;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    box-shadow: 0 2px 9px rgba(0, 0, 0, 0.0532);
+  }
+
+  &__item {
+    @include text-preset5Reg;
+    color: $grey950;
+    margin-bottom: 8px;
+  }
+}
