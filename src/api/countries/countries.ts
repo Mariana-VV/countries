@@ -15,11 +15,8 @@ export const getCountries = async () => {
 
 export const getCountry = async (name: string) => {
   return client
-    .get<Country[]>(endpoints.details(name))
+    .get<Country>(endpoints.details(name))
     .then((response) => {
-      console.log(response);
-      console.log(response.data);
-
       return response.data;
     })
 

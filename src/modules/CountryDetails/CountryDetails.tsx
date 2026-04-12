@@ -7,7 +7,7 @@ import "./CountryDetails.scss";
 export const CountryDetails = () => {
   const { cca2 } = useParams();
 
-  const [country, setCountry] = useState<Country>({});
+  const [country, setCountry] = useState<Country | null>(null);
 
   useEffect(() => {
     getCountry(cca2 || "").then((value: Country) => setCountry(value));
@@ -25,9 +25,9 @@ export const CountryDetails = () => {
             <h1 className="details__title">{country?.name?.common}</h1>
             <p>Native Name:{}</p>
             <p>Population: {country?.population}</p>
-            <p>Region:{country.region}</p>
-            <p>Sub Region:{country.subregion}</p>
-            <p>Top Level Domain:{country.tld}</p>
+            <p>Region:{country?.region}</p>
+            <p>Sub Region:{country?.subregion}</p>
+            <p>Top Level Domain:{country?.tld}</p>
             <p>Currencies:{}</p>
             <p>Languages:{}</p>
             <div className="details__borders">
