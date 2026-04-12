@@ -19,4 +19,5 @@ export interface Country {
   tld: string;
   currencies: object;
   borders: string[];
+  continents: string;
 }
