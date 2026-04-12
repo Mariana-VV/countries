@@ -12,3 +12,12 @@
     @include text-preset2;
   }
 }
+
+@include onMobile {
+  .header {
+    & h1 {
+      font-weight: 800;
+      font-size: 0.875rem;
+    }
+  }
+}

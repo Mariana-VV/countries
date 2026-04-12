@@ -13,22 +13,16 @@ export const getCountries = async () => {
     });
 };
 
-export const getCountry = async (
-  // name: Readonly<Params<string>> | undefined | string,
-  name: string,
-) => {
+export const getCountry = async (name: string) => {
   return client
-    .get<Country[]>(endpoints.details)
+    .get<Country[]>(endpoints.details(name))
     .then((response) => {
+      console.log(response);
+      console.log(response.data);
+
       return response.data;
     })
-    .then((countries) => {
-      return countries.find((c) => {
-        console.log(c);
 
-        return c.name.common == name;
-      });
-    })
     .catch((error) => {
       throw new Error(error.message);
     });

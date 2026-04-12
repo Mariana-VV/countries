@@ -8,6 +8,7 @@
   &__btn {
     padding: 4px 32px;
     box-shadow: 0 0 7px rgba(0, 0, 0, 0.1);
+    background: transparent;
     @include flex;
     gap: 8px;
     color: $grey950;

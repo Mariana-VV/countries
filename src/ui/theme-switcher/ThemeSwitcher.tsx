@@ -56,8 +56,7 @@ export const ThemeSwitcher: React.FC = () => {
               fill="white"
             />
           </svg>
-
-          <p></p>
+          <p>Light Mode</p>
         </div>
       )}
     </button>

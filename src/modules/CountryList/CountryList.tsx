@@ -6,10 +6,7 @@ type Props = {
 };
 
 export const CountryList: React.FC<Props> = ({ countries }) => {
-  return (
-    countries &&
-    countries.map((country) => (
-      <CountryItem country={country} key={country.name.common} />
-    ))
-  );
+  return countries.map((country) => (
+    <CountryItem country={country} key={country.name.common} />
+  ));
 };

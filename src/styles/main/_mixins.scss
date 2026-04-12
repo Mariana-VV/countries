@@ -1,11 +1,36 @@
+@use "../main/variables" as *;
+
 @mixin text-preset2 {
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 800;
   line-height: 137.5%;
 }
 
 @mixin text-preset3 {
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 800;
   line-height: 145%;
+}
+
+@mixin text-preset6 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 13.5;
+}
+
+@mixin flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin text-preset2-1 {
+  line-height: 137.5%;
+  font-weight: 800;
+}
+
+@mixin flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }

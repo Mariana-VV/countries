@@ -14,8 +14,9 @@ export const FilterList: React.FC<Props> = ({ addChoosenContinent }) => {
 
   return (
     <div className="filter">
-      <span className="filter__label">Filter by Region</span>
       <button onClick={handleIsOpen} className="filter__btn">
+        <span className="filter__label">Filter by Region</span>
+
         <svg
           width="9"
           height="6"
@@ -35,12 +36,15 @@ export const FilterList: React.FC<Props> = ({ addChoosenContinent }) => {
         </svg>
       </button>
       {isOpen && (
-        <ul className="filter__list">
+        <ul className="filter__list" onBlur={() => setIsOpen(false)}>
           {continents.map((continent) => (
             <li
               className="filter__item"
               key={continent}
-              onClick={() => addChoosenContinent(continent)}
+              onClick={() => {
+                addChoosenContinent(continent);
+                setIsOpen(false);
+              }}
             >
               {continent}
             </li>

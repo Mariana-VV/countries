@@ -9,7 +9,7 @@ export const Root = () => (
     <Routes>
       <Route path="/" element={<App />}>
         <Route index element={<CountryPage />} />
-        <Route path="/:name" element={<CountryDetailsPage />} />
+        <Route path="/:cca2" element={<CountryDetailsPage />} />
       </Route>
     </Routes>
   </HashRouter>

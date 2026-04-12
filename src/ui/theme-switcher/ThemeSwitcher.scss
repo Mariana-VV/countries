@@ -1,9 +1,17 @@
 @use "../../styles/globals.scss" as *;
+@use "../../styles/main/mixins" as *;
 
 .switcher {
-  &__light,
+  background: transparent;
+  &__light {
+    @include flex;
+    gap: 8px;
+    background: light-dark($white, transparent);
+    color: light-dark($grey400, $white);
+  }
   &__dark {
-    display: flex;
+    @include flex;
+
     gap: 8px;
     background: light-dark($white, $blue900);
     color: light-dark($grey400, $white);

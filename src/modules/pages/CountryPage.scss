@@ -1,9 +1,32 @@
 @use "../../styles/globals.scss" as *;
 
 .countries {
+  margin-top: 48px;
   &__block {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     row-gap: 72px;
+    column-gap: 72px;
+  }
+}
+
+@include onTablet {
+  .countries {
+    &__block {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+
+@include onMobile {
+  .countries {
+    margin-top: 24px;
+    &__block {
+      display: grid;
+      grid-template-columns: 1fr;
+      row-gap: 40px;
+      column-gap: 0;
+    }
   }
 }
